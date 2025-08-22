@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hostel Room Management Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Hostel Room Management Portal</h1>
+    <p>Total Rooms: <span id="totalRooms">50</span></p>
+  </header>
+
+  <section class="form-section">
+    <h2>Add or Update Room</h2>
+    <form id="roomForm">
+      <input type="number" id="roomNumber" placeholder="Room Number (1-50)" min="1" max="50" required />
+      <input type="text" id="guestName" placeholder="Guest Name" required />
+      <select id="roomStatus">
+        <option value="Vacant">Vacant</option>
+        <option value="Occupied">Occupied</option>
+      </select>
+      <label>Occupied Date:</label>
+      <input type="date" id="occupiedDate" />
+      <label>Leave Date:</label>
+      <input type="date" id="leaveDate" />
+      <label>Guest Photo:</label>
+      <input type="file" id="guestPhoto" accept="image/*" />
+      <button type="submit">Save</button>
+    </form>
+  </section>
+
+  <section class="room-table">
+    <h2>Room Records</h2>
+    <table id="roomTable">
+      <thead>
+        <tr>
+          <th>Room No.</th>
+          <th>Guest Name</th>
+          <th>Status</th>
+          <th>Occupied Date</th>
+          <th>Leave Date</th>
+          <th>Photo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Data will be injected here -->
+      </tbody>
+    </table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
